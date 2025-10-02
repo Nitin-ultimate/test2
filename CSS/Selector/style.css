@@ -33,3 +33,63 @@ h3 ,h1 {
     background-color: darkblue;
     color:aliceblue
 }
+
+/* ATTRIBUTE SELECTOR */
+input[type="text"] {
+    color: white;
+}
+input[type="password"] {
+    color: rgb(251, 10, 10);
+}
+
+/* SIBLING COMBINATOR */
+p + h3 {
+    text-decoration: underline;
+}
+
+.upvote + button {
+    background-color: aquamarine;
+}
+
+/* CHILD COMBINATOR */
+div > input {
+    background-color: dimgrey;
+}
+
+/* PSEUDO CLASS */
+button:hover{
+    color: white;
+    background-color: black;
+}
+h3:hover{
+    text-decoration: none;
+}
+button:active{
+    background-color: blueviolet;
+    color: black;
+}
+p:active{
+    font-weight: bold;
+    color: green;
+}
+input[type="radio"]:checked + label {
+    color: red;
+    font-weight: bold;
+}
+
+div:nth-of-type(2n) {
+    background-color: blanchedalmond;
+}
+
+/* PSEUDO ELEMENT */
+h1::first-letter {
+    color: black;
+}
+
+p::first-line {
+    color:blue;
+}
+
+p::selection {
+    background-color: beige;
+}
