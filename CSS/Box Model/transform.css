@@ -1,0 +1,35 @@
+section {
+    margin-top: 100px
+}
+div {
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: rgb(241, 100, 100);
+    border: 5px solid black;
+    margin: 10px;
+}
+div:nth-of-type(2n) {
+    background-color: rgb(110, 110, 250);
+}
+div:nth-of-type(3n) {
+    background-color: rgb(157, 76, 232);
+}
+
+/* TRANSFORM */
+#box1{
+    transform:rotate(180deg);
+}
+#box2{
+    transform:scale(0.2, 0.7);
+}
+#box3{
+    transform:translate(50px,50px);
+}
+#box4{
+    transform:skew(30deg);
+}
+#box5{
+    transform:skew(30deg) translateY(50px);
+    box-shadow: 5px 5px 10px black;
+}

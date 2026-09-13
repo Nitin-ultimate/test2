@@ -21,3 +21,15 @@ button {
     background-color: blue;
     padding: 2px 2px;
 }
+.fade {
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    margin-left: 20px;;
+    transition: margin-left 2s ease-in-out 0.2s;
+    
+}
+.fade:hover {
+    background-color: aqua;
+    margin-left: 400px;
+}
